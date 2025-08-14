@@ -1,0 +1,192 @@
+[
+  {
+    "time": 50,
+    "type": "off",
+    "node": 26
+  },
+  {
+    "time": 50,
+    "type": "on",
+    "node": 26
+  },
+  {
+    "time": 100,
+    "type": "off",
+    "node": 45
+  },
+  {
+    "time": 100,
+    "type": "on",
+    "node": 45
+  },
+  {
+    "time": 150,
+    "type": "off",
+    "node": 44
+  },
+  {
+    "time": 150,
+    "type": "on",
+    "node": 44
+  },
+  {
+    "time": 200,
+    "type": "off",
+    "node": 44
+  },
+  {
+    "time": 200,
+    "type": "on",
+    "node": 44
+  },
+  {
+    "time": 250,
+    "type": "off",
+    "node": 45
+  },
+  {
+    "time": 250,
+    "type": "on",
+    "node": 45
+  },
+  {
+    "time": 300,
+    "type": "off",
+    "node": 45
+  },
+  {
+    "time": 300,
+    "type": "on",
+    "node": 45
+  },
+  {
+    "time": 350,
+    "type": "off",
+    "node": 25
+  },
+  {
+    "time": 350,
+    "type": "on",
+    "node": 25
+  },
+  {
+    "time": 400,
+    "type": "off",
+    "node": 45
+  },
+  {
+    "time": 400,
+    "type": "on",
+    "node": 45
+  },
+  {
+    "time": 450,
+    "type": "off",
+    "node": 53
+  },
+  {
+    "time": 450,
+    "type": "on",
+    "node": 53
+  },
+  {
+    "time": 500,
+    "type": "off",
+    "node": 21
+  },
+  {
+    "time": 500,
+    "type": "on",
+    "node": 21
+  },
+  {
+    "time": 550,
+    "type": "off",
+    "node": 21
+  },
+  {
+    "time": 550,
+    "type": "on",
+    "node": 21
+  },
+  {
+    "time": 600,
+    "type": "off",
+    "node": 26
+  },
+  {
+    "time": 600,
+    "type": "on",
+    "node": 26
+  },
+  {
+    "time": 650,
+    "type": "off",
+    "node": 34
+  },
+  {
+    "time": 650,
+    "type": "on",
+    "node": 34
+  },
+  {
+    "time": 700,
+    "type": "off",
+    "node": 28
+  },
+  {
+    "time": 700,
+    "type": "on",
+    "node": 28
+  },
+  {
+    "time": 750,
+    "type": "off",
+    "node": 21
+  },
+  {
+    "time": 750,
+    "type": "on",
+    "node": 21
+  },
+  {
+    "time": 800,
+    "type": "off",
+    "node": 14
+  },
+  {
+    "time": 800,
+    "type": "on",
+    "node": 14
+  },
+  {
+    "time": 850,
+    "type": "off",
+    "node": 28
+  },
+  {
+    "time": 850,
+    "type": "on",
+    "node": 28
+  },
+  {
+    "time": 900,
+    "type": "off",
+    "node": 21
+  },
+  {
+    "time": 900,
+    "type": "on",
+    "node": 21
+  },
+  {
+    "time": 950,
+    "type": "off",
+    "node": 29
+  },
+  {
+    "time": 950,
+    "type": "on",
+    "node": 29
+  }
+]
